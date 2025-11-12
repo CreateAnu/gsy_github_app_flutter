@@ -5,85 +5,80 @@
 [![GitHub forks](https://img.shields.io/github/forks/CarGuo/GSYGithubAppFlutter.svg)](https://github.com/CarGuo/GSYGithubAppFlutter/network)
 [![GitHub issues](https://img.shields.io/github/issues/CarGuo/GSYGithubAppFlutter.svg)](https://github.com/CarGuo/GSYGithubAppFlutter/issues)
 [![GitHub license](https://img.shields.io/github/license/CarGuo/GSYGithubAppFlutter.svg)](https://github.com/CarGuo/GSYGithubAppFlutter/blob/master/LICENSE)
-[![star](https://gitcode.com/ZuoYueLiang/gsy_github_app_flutter/star/badge.svg)](https://gitcode.com/ZuoYueLiang/gsy_github_app_flutter)
+
+### [Chinese Readme](https://github.com/CarGuo/GSYGithubAppFlutter/blob/master/README.md)
 
 
-### [English Readme](https://github.com/CarGuo/GSYGithubAppFlutter/blob/master/README_EN.md)
+## A cross-platform open source Github client App, offering richer features and better experience. Designed for better daily management and maintenance of your personal Github account, providing a more convenient driving experience～～Σ(￣。￣ﾉ)ﾉ. The project involves various common widgets, networking, databases, design patterns, theme switching, multi-language support, state management (Redux, Riverpod, Provider), and more. During the development and learning process, it provides rich comparisons with equivalent implementations:
 
 
-## 一款跨平台的开源Github客户端App，提供更丰富的功能，更好体验，旨在更好的日常管理和维护个人Github，提供更好更方便的驾车体验～～Σ(￣。￣ﾉ)ﾉ。项目涉及各种常用控件、网络、数据库、设计模式、主题切换、多语言、状态管理（Redux、Riverpod、Provider）等。在开发学习过程中，提供丰富的同款对比：
-
-
-* ### 同款Weex版 （ https://github.com/CarGuo/GSYGithubAppWeex ）
-* ### 同款ReactNative版 （ https://github.com/CarGuo/GSYGithubApp ）
-* ### 同款Android Kotlin View版本（ https://github.com/CarGuo/GSYGithubAppKotlin ）
-* ### 同款Android Compose版本（ https://github.com/CarGuo/GSYGithubAppCompose ）
-
-* ### 简单 Flutter 独立学习项目 ( https://github.com/CarGuo/gsy_flutter_demo )
+* ### Simple Flutter standalone learning project ( https://github.com/CarGuo/gsy_flutter_demo )
+* ### Same Weex version ( https://github.com/CarGuo/GSYGithubAppWeex )
+* ### Same ReactNative version ( https://github.com/CarGuo/GSYGithubApp )
+* ### Same Android Kotlin version ( https://github.com/CarGuo/GSYGithubAppKotlin )
 
 
 
-## 相关文章
+## Related Articles
 
-| 公众号   | 掘金     |  知乎    |  CSDN   |   简书   
-|---------|---------|--------- |---------|---------|
-| GSYTech  |  [点我](https://juejin.cn/user/582aca2ba22b9d006b59ae68/posts)    |   [点我](https://www.zhihu.com/people/carguo)       |   [点我](https://blog.csdn.net/ZuoYueLiang)  |   [点我](https://www.jianshu.com/u/6e613846e1ea)  
-
-- ### [Flutter系列文章专栏](https://juejin.cn/column/6960546078202527774)
+- ## [Flutter Series Articles Column](https://juejin.cn/column/6960546078202527774)
 
 ----
-- ### [Flutter 独立简单学习演示项目](https://github.com/CarGuo/gsy_flutter_demo)
-- ### [Flutter 完整开发实战详解 Gitbook 预览下载](https://github.com/CarGuo/gsy_flutter_book)
-- ### [所有运行问题请点击这里](https://github.com/CarGuo/gsy_github_app_flutter/issues/13)
+- ## [Flutter Simple Learning Demo Project](https://github.com/CarGuo/gsy_flutter_demo)
+- ## [Flutter Complete Development Practical Detailed Gitbook Preview Download](https://github.com/CarGuo/gsy_flutter_book)
+- ## [For all running issues please click here](https://github.com/CarGuo/gsy_github_app_flutter/issues/13)
 
-* ### GSY老书：[《Flutter开发实战详解》](https://item.jd.com/12883054.html)上架啦：[京东](https://item.jd.com/12883054.html) / [当当](http://product.dangdang.com/28558519.html) / 电子版[京东读书](https://e.jd.com/30624414.html)和[Kindle](https://www.amazon.cn/dp/B08BHQ4TKK/ref=sr_1_5?__mk_zh_CN=亚马逊网站&keywords=flutter&qid=1593498531&s=digital-text&sr=1-5)
 
-- ### [如果克隆太慢或者图片看不到，可尝试从码云地址下载](https://gitee.com/CarGuo/GSYGithubAppFlutter)
+| WeChat Official Account   | Juejin     |  Zhihu    |  CSDN   |   Jianshu
+|---------|---------|--------- |---------|---------|
+| GSYTech  |  [Click me](https://juejin.im/user/582aca2ba22b9d006b59ae68/posts)    |   [Click me](https://www.zhihu.com/people/carguo)       |   [Click me](https://blog.csdn.net/ZuoYueLiang)  |   [Click me](https://www.jianshu.com/u/6e613846e1ea)
+
+- ### [If cloning is too slow or if images don't display, you can try downloading from the Gitee address](https://gitee.com/CarGuo/GSYGithubAppFlutter)
 
 
 
 -----
 
-## 须知
+## Important Notes
 
-> **因为是偏学习展示项目，所以项目里会有各式各样的模式、库、UI等，请不要介意**
+> **Since this is primarily a learning and demonstration project, it includes various patterns, libraries, UIs, etc. Please don't mind the diversity**
 > 
-> 0、 全局状态管理目前有多种模式，包括 Provider、Redux、Riverpod 等
+> 1. Global state management includes multiple approaches: Provider, Redux, Riverpod, etc.
 > 
-> 1、 TrendPage ： 目前采用纯  riverpod  状态管理，演示
+> 2. TrendPage: Currently demonstrates pure Riverpod state management
 >
-> 2、 Provider：目前在 RepositoryDetailPage 出使用
+> 3. Provider: Currently used in RepositoryDetailPage
 >
-> 3、 Redux：目前展示了全局登陆和用户信息等上面使用。
-> 
-> 4、 riverpod：目前用于管理全局灰度，多语言。
+> 4. Redux: Currently demonstrates global login and user information management
 >
-> 5、 Repos 等请求展示了 graphQL
-> 
-> 6、 Redux：目前展示了全局登陆和用户信息等上面使用。
-> 
-> 7、 Signals：目前用于 NotifyPage、RepositoryDetailFileListPage 页面内状态管理
-> 
-> **列表显示有多个，其中：**
-> 
-> 1、**gsy_pull_load_widget.dart.dart**
-> `common_list_page.dart 等使用，搭配 gsy_list_state.dart 使用`
+> 5. riverpod: Currently used to manage global grayscale mode and multi-language support
 >
-> 2、**gsy_pull_new_load_widget.dart.dart**
-> `dynamic_page.dart 等使用，搭配 gsy_bloc_list_state.dart 使用`
-> `有 iOS 和 Android 两种风格下拉风格支持`
+> 6. Repos and other requests demonstrate GraphQL implementation
 > 
-> 3、**gsy_nested_pull_load_widget.dart**
-> `trend_page.dart 等使用，配置sliver 效果`
+> 7. Redux: Currently demonstrates global login and user information management
+> 
+> 8. Signals: Currently used for in-page state management in NotifyPage and RepositoryDetailFileListPage
+> 
+> **There are multiple list displays, including:**
+> 
+> 1. **gsy_pull_load_widget.dart**
+> `Used in common_list_page.dart, etc., paired with gsy_list_state.dart`
+>
+> 2. **gsy_pull_new_load_widget.dart**
+> `Used in dynamic_page.dart, etc., paired with gsy_bloc_list_state.dart`
+> `Supports both iOS and Android pull-to-refresh styles`
+> 
+> 3. **gsy_nested_pull_load_widget.dart**
+> `Used in trend_page.dart, etc., configured with sliver effect`
 
 
-## 编译运行流程
+## Compilation and Running Process
 
-1、配置好Flutter开发环境(目前Flutter SDK 版本 **3.35**)，可参阅 [【搭建环境】](https://flutterchina.club)。
+1. Set up the Flutter development environment (current Flutter SDK version **3.35**), see [Setting up the environment](https://flutterchina.club).
 
-2、clone代码，执行`Packages get`安装第三方包。(因为某些不可抗力原因，国内可能需要设置代理: [代理环境变量](https://flutterchina.club/setup-windows/))
+2. Clone the code, run `Packages get` to install third-party packages. (Due to certain reasons beyond control, you may need to set up a proxy in China: [Proxy environment variables](https://flutterchina.club/setup-windows/))
 
->### 3、重点：你需要自己在lib/common/config/目录下 创建一个`ignoreConfig.dart`文件，然后输入你申请的Github client_id 和 client_secret。
+>### 3. Important: You need to create an `ignoreConfig.dart` file in the lib/common/config/ directory yourself, and then enter your registered Github client_id and client_secret.
 
      class NetConfig {
        static const CLIENT_ID = "xxxx";
@@ -92,48 +87,47 @@
      }
 
 
-   [      注册 Github APP 传送门](https://github.com/settings/applications/new)，当然，前提是你现有一个github账号(～￣▽￣)～ 。
+   [      Register Github APP link](https://github.com/settings/applications/new), of course, the prerequisite is that you already have a github account (～￣▽￣)～.
  
-### 4、如果使用安全登录（授权登录），那么在上述注册 Github App 的 Authorization callback URL 一栏必须填入 `gsygithubapp://authed`
+### 4. If using secure login (authorization login), then in the above Github App registration, the Authorization callback URL field must be filled with `gsygithubapp://authed`
 
 <div>
 <img src="http://img.cdn.guoshuyu.cn/register0.png" width="426px"/>
 <img src="http://img.cdn.guoshuyu.cn/register1.jpg" width="426px"/>
 </div>
 
-### 5、运行之前请注意下
+### 5. Please note before running
 
->### 1、本地 Flutter SDK 版本 3.35 ； 2、是否执行过 `flutter pub get`；3、 网络等问题参考: [如果出现登陆失败或者请求失败 ](https://github.com/CarGuo/gsy_github_app_flutter/issues/643)
+>### 1. Local Flutter SDK version 3.35; 2. Have you executed `flutter pub get`; 3. For network and other issues, refer to: [If login fails or requests fail](https://github.com/CarGuo/gsy_github_app_flutter/issues/643)
 
 
-### 下载
+### Download
 
-#### Apk下载链接： [Apk下载链接1 ](https://github.com/CarGuo/gsy_github_app_flutter/releases)
-#### Apk下载链接： [Apk下载链接2 ](https://www.openapk.net/gsygithubappflutter/com.shuyu.gsygithub.gsygithubappflutter/)
+#### APK download link: [APK download link 1](https://github.com/CarGuo/gsy_github_app_flutter/releases)
+#### APK download link: [APK download link 2](https://www.openapk.net/gsygithubappflutter/com.shuyu.gsygithub.gsygithubappflutter/)
 ![openapk](https://www.openapk.net/images/openapk-badge.png)
 
-| 类型          | 二维码                                      |
+| Type          | QR Code                                      |
 | ----------- | ---------------------------------------- |
-| **Apk二维码**  | ![](./download.png) |
-| **iOS暂无下载** | |
+| **APK QR Code**  | ![](./download.png) |
+| **iOS download not available** | |
 
 
 
-## 项目结构图
+## Project Structure Diagram
 
 ![](./framework2.png)
 
 
 
 
-### 常见问题
+### Common Issues
 
-* 如果包同步失败，一般都是因为没设置包代理，可以参考：[环境变量问题](https://github.com/CarGuo/GSYGithubAppFlutter/issues/13)
+* If package synchronization fails, it's usually because the package proxy is not set. You can refer to: [Environment variable issues](https://github.com/CarGuo/GSYGithubAppFlutter/issues/13)
 
-* [如果克隆太慢，可尝试码云地址下载](https://gitee.com/CarGuo/GSYGithubAppFlutter)
+* [If cloning is too slow, you can try downloading from the Gitee address](https://gitee.com/CarGuo/GSYGithubAppFlutter)
 
-### 示例图片
-### 示例图片
+### Example Images
 
 ![](./ios.gif)
 
@@ -146,13 +140,13 @@
 <img src="http://img.cdn.guoshuyu.cn/showapp3.jpg" width="426px"/>
 
 
-### 框架
+### Framework
 
->当前 Flutter SDK 版本 3.35
+>Current Flutter SDK version 3.35
 
 ```
-用户交互 → UI层(Widget/Page) → 状态层(Redux/Provider/Riverpod) → 服务层(Repositories) 
-       → 网络层(Net) → GitHub API → 数据模型(Model) → 本地存储(DB) → UI更新
+User Interaction → UI Layer(Widget/Page) → State Layer(Redux/Provider/Riverpod/Signals) → Service Layer(Repositories)
+       → Network Layer(Net) → GitHub API → Data Model(Model) → Local Storage(DB) → UI Update
 ```
 
 ```
@@ -183,54 +177,54 @@
 
 ```
 lib/
-├── main.dart              # 应用入口点
-├── main_prod.dart         # 生产环境入口点
-├── app.dart               # 应用配置与路由
-├── common/                # 公共功能模块
-│   ├── config/            # 应用配置
-│   ├── event/             # 事件总线
-│   ├── local/             # 本地化
-│   ├── localization/      # 多语言支持
-│   ├── net/               # 网络请求
-│   ├── repositories/      # 数据仓库
-│   ├── router/            # 路由配置
-│   ├── style/             # 样式配置
-│   └── utils/             # 工具类
-├── db/                    # 数据库相关
-│   ├── provider/          # 数据库提供者
-│   ├── sql_manager.dart   # SQL管理器
-│   └── sql_provider.dart  # SQL提供者
-├── env/                   # 环境配置
-├── model/                 # 数据模型
-├── page/                  # 页面
-│   ├── debug/             # 调试页面
-│   ├── dynamic/           # 动态页面
-│   ├── home/              # 主页
-│   ├── issue/             # Issue相关页面
-│   ├── login/             # 登录页面
-│   ├── push/              # 推送相关页面
-│   ├── release/           # 发布相关页面
-│   ├── repos/             # 仓库相关页面
-│   ├── search/            # 搜索页面
-│   ├── trend/             # 趋势页面
-│   └── user/              # 用户相关页面
-├── provider/              # Provider状态管理
-├── redux/                 # Redux状态管理
-│   ├── middleware/        # Redux中间件
-│   ├── gsy_state.dart     # Redux状态定义
-│   ├── login_redux.dart   # 登录状态管理
-│   └── user_redux.dart    # 用户状态管理
-├── test/                  # 测试相关
-└── widget/                # 自定义组件
-    ├── anima/             # 动画组件
-    ├── markdown/          # Markdown渲染组件
-    ├── menu/              # 菜单组件
-    ├── particle/          # 粒子效果组件
-    ├── pull/              # 下拉刷新组件
-    └── state/             # 状态相关组件
+├── main.dart              # Application entry point
+├── main_prod.dart         # Production environment entry point
+├── app.dart               # Application configuration and routing
+├── common/                # Common functionality modules
+│   ├── config/            # Application configuration
+│   ├── event/             # Event bus
+│   ├── local/             # Localization
+│   ├── localization/      # Multi-language support
+│   ├── net/               # Network requests
+│   ├── repositories/      # Data repositories
+│   ├── router/            # Routing configuration
+│   ├── style/             # Style configuration
+│   └── utils/             # Utility classes
+├── db/                    # Database related
+│   ├── provider/          # Database providers
+│   ├── sql_manager.dart   # SQL manager
+│   └── sql_provider.dart  # SQL provider
+├── env/                   # Environment configuration
+├── model/                 # Data models
+├── page/                  # Pages
+│   ├── debug/             # Debug pages
+│   ├── dynamic/           # Dynamic pages
+│   ├── home/              # Home page
+│   ├── issue/             # Issue related pages
+│   ├── login/             # Login page
+│   ├── push/              # Push related pages
+│   ├── release/           # Release related pages
+│   ├── repos/             # Repository related pages
+│   ├── search/            # Search page
+│   ├── trend/             # Trend page
+│   └── user/              # User related pages
+├── provider/              # Provider state management
+├── redux/                 # Redux state management
+│   ├── middleware/        # Redux middleware
+│   ├── gsy_state.dart     # Redux state definition
+│   ├── login_redux.dart   # Login state management
+│   └── user_redux.dart    # User state management
+├── test/                  # Test related
+└── widget/                # Custom widgets
+    ├── anima/             # Animation widgets
+    ├── markdown/          # Markdown rendering widgets
+    ├── menu/              # Menu widgets
+    ├── particle/          # Particle effect widgets
+    ├── pull/              # Pull-to-refresh widgets
+    └── state/             # State related widgets
 ```
 
-riverpod 页面内状态管理：
+Riverpod page state management:
 
 ```
 ┌───────────────────────────────────────────────────────────────────────────┐
@@ -296,7 +290,7 @@ riverpod 页面内状态管理：
 └───────────────────────────────────────────────────────────────────────────┘
 ```
 
-provider 页面内状态管理：
+Provider page state management:
 
 ```
 +-----------------------------------------------------+
@@ -351,14 +345,12 @@ provider 页面内状态管理：
 ![](p3.png)
 ![](p4.png)
 
+
 ## Star History Chart
 
 [![Star History Chart](https://api.star-history.com/svg?repos=CarGuo/gsy_github_app_flutter&type=Date)](https://star-history.com/#CarGuo/gsy_github_app_flutter&Date)
 
 
-![](http://img.cdn.guoshuyu.cn/thanks.jpg)
-
-![](http://img.cdn.guoshuyu.cn/wechat_qq.png)
 
 
 ### LICENSE
@@ -372,4 +364,5 @@ Licensed works, modifications, and larger works may be distributed under differe
 ```
 
 
- 
+
+​

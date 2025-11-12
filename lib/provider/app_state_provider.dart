@@ -58,7 +58,7 @@ class AppGrepState extends _$AppGrepState {
 class AppLocalState extends _$AppLocalState {
   @override
   Locale build() {
-    return const Locale('en', 'US');
+    return WidgetsBinding.instance.platformDispatcher.locale;
   }
 
   _getLocale(int? index) {
